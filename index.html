@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darshan Joshi - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN PAGE -->
+  <div id="loginPage" class="fadeIn">
+    <div class="auth-container">
+      <h2>Welcome Back 👋</h2>
+      <p class="subtitle">Login to access your portfolio</p>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p id="errorMsg"></p>
+      <p class="switch">Don't have an account? <a href="#" onclick="showRegister()">Register</a></p>
+    </div>
+  </div>
+
+  <!-- REGISTER PAGE -->
+  <div id="registerPage" class="fadeIn">
+    <div class="auth-container">
+      <h2>Create Your Account 🚀</h2>
+      <p class="subtitle">Join now and explore your portfolio</p>
+      <input type="text" id="newUsername" placeholder="Create Username">
+      <input type="email" id="newEmail" placeholder="Enter Email">
+      <input type="password" id="newPassword" placeholder="Create Password">
+      <input type="password" id="confirmPassword" placeholder="Confirm Password">
+      <button onclick="register()">Register</button>
+      <p id="registerMsg"></p>
+      <p class="switch">Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO PAGE -->
+  <div id="portfolio">
+
+    <header>
+      <div class="logo">DJ.</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </header>
+
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Darshan Joshi</h1>
+        <p>B.Tech (IT) Student · Web Developer · Prompt Engineer</p>
+        <p>I build clean, modern, responsive websites and love turning ideas into fast, user-friendly experiences.</p>
+        <button class="btn1" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">See Projects</button>
+        <button class="btn2" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Email Me</button>
+        <button class="btn3" onclick="window.open('https://github.com/Darshan00037','_blank')">GitHub</button>
+      </div>
+      <div class="hero-img">
+        <img src="darshan.jpg" alt="Darshan Joshi">
+      </div>
+    </div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>Hi, I'm Darshan Joshi. I focus on modern web apps — React, Tailwind, Node — and I am passionate about technology and problem-solving. I love exploring Artificial Intelligence, web development, and modern IT innovations. My focus is on building creative and efficient solutions while learning new skills every day.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><h3>Frontend</h3><p>React, Next.js, Tailwind CSS, HTML, CSS, JS/TS</p></div>
+        <div class="skill-card"><h3>Backend</h3><p>Node.js, Express, REST APIs</p></div>
+        <div class="skill-card"><h3>Security</h3><p>SSL/TLS basics, hashing (SHA, Merkle Tree idea)</p></div>
+        <div class="skill-card"><h3>AI Prompt Engineering</h3><p>ChatGPT, Blackbox, Gamma.io</p></div>
+        <div class="skill-card"><h3>Tools</h3><p>Git & GitHub, VS Code, Netlify</p></div>
+        <div class="skill-card"><h3>Soft Skills</h3><p>Communication, teamwork, problem-solving</p></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Secure Portfolio</h3>
+          <p>This website – login first, then see portfolio. Built with React + Tailwind, client-only demo auth.</p>
+          <button>View Demo</button>
+        </div>
+        <div class="project-card">
+          <h3>Cloud Cost Compare</h3>
+          <p>A small dashboard comparing AWS vs Azure pricing models for common services.</p>
+          <button>View Demo</button>
+        </div>
+        <div class="project-card">
+          <h3>Blockchain Basics Site</h3>
+          <p>Educational microsite explaining hash functions, RSA, Merkle trees in simple words.</p>
+          <button>View Demo</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <p>Email: darshanjoshi813@gmail.com</p>
+          <p>Location: India</p>
+        </div>
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Darshan Joshi. Built with ❤
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
